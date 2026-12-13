@@ -1,0 +1,346 @@
+
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>mohd. Aalim</title>
+<meta name="description" content="Mohd. Aalim की आधिकारिक वेबसाइट। धामपुर, बिजनौर और उनके परिचय के बारे में जानकारी।">
+<meta name="author" content="Mohd. Aalim">
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-image: url('images/background.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    color: #172033;
+}
+
+}
+header {
+    background: #101827;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+header h1 {
+    margin: 0;
+    font-size: 27px;
+}
+header p {
+    color: #cbd5e1;
+}
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    padding: 20px;
+}
+nav button {
+    padding: 15px 25px;
+    border: 0;
+    border-radius: 10px;
+    color: white;
+    font-size: 17px;
+    cursor: pointer;
+    background: #2563eb;
+}
+nav button:last-child {
+    background: #0f766e;
+}
+.search {
+    display: block;
+    width: 90%;
+    max-width: 500px;
+    padding: 14px;
+    margin: 10px auto 25px;
+    border: 1px solid #ccc;
+    border-radius: 9px;
+    font-size: 16px;
+}
+main {
+    max-width: 1000px;
+    margin: auto;
+    padding: 15px;
+}
+.section {
+    display: none;
+}
+.section.active {
+    display: block;
+}
+.card {
+    background: rgba(255, 255, 255,0.12);
+    color: white;
+    padding: 20px;
+    margin: 12px 0;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px #0001;
+}
+.download {
+    display: inline-block;
+    background: #2563eb;
+    color: white;
+    padding: 10px 18px;
+    border-radius: 7px;
+    text-decoration: none;
+}
+footer {
+    background: #101827;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+<style>
+h1 {
+    color: #ffffff !important;
+    font-size: 42px;
+    font-weight: bold;
+    text-align: center;
+    text-shadow: 2px 2px 8px #172554;
+}
+</style>
+</head>
+<body>
+<div style="text-align: center; padding: 50px 15px; background: 255; color: white; border-radius: 15px; margin: 20px auto;">
+  <h1 style="color: rgba(255); font-size: 38px;">Mohd Aalim</h1>
+
+  <h2>वेबसाइट पर आपका स्वागत है!</h2>
+
+  <p style="font-size: 18px;">
+
+  </p>
+
+  <p style="font-size: 16px;">
+   
+  </p>
+</div>
+
+ 
+<header>
+    <h1 style="color: #ffffff; text-align: laft; font-size: 38px; font-weight: bold; text-shadow: 2px 2px 6px #172554;">
+  ANDROID & WINDOWS PC
+ </h1>  
+  <h1 style="color: #ffffff; text-align: laft; font-size: 20px; font-weight: bold; text-shadow: 2px 2px 6px #172554;">
+   <p>Apps, Games & Software Download</p>
+</h1>
+   
+</header>
+
+<nav>
+    <button onclick="showSection('android')">
+        ANDROID
+    </button>
+
+    <button onclick="showSection('windows')">
+        WINDOWS PC
+    </button>
+</nav>
+
+<input
+    class="search"
+    type="text"
+    id="search"
+    placeholder="Search Apps, Games & Software..."
+    oninput="searchItems()"
+>
+
+<main>
+
+
+<section id="android" class="section active"> 
+   <h2>📱 Android Apps & Games</h2>
+
+    <h3>🎮 Popular Android Games</h3>
+
+<div class="card">
+    <img src="images/freefire.jfif"
+         alt="Free Fire MAX"
+         style="width:120px;height:120px;object-fit:contain;">
+
+    <h3>Free Fire MAX</h3>
+    <p>Android Battle Royale Game</p>
+
+    <a class="download"
+       href="https://play.google.com/store/apps/details?id=com.dts.freefiremax"
+       target="_blank">
+       Download Game
+    </a>
+</div>
+
+    
+<div class="card">
+    <img src="images/subway.jfif"
+         style="width:120px;height:120px;object-fit:contain;"
+         alt="Subway Surfers">
+
+    <h3>Subway Surfers</h3>
+    <p>Android Running Game</p>
+
+    <a class="download"
+       href="https://play.google.com/store/apps/details?id=com.kiloo.subwaysurf"
+       target="_blank">Download Game</a>
+</div>
+
+
+    <h3>📲 Popular Android Apps</h3>
+
+
+<div class="card">
+    <img src="images/whatsapp.jfif"
+         style="width:120px;height:120px;object-fit:contain;"
+         alt="WhatsApp">
+
+    <h3>WhatsApp</h3>
+    <p>Android Messaging App</p>
+
+    <a class="download"
+       href="https://play.google.com/store/apps/details?id=com.whatsapp"
+       target="_blank">Download App</a>
+</div>
+
+    
+<div class="card">
+    <img src="images/telegram.jfif"
+         style="width:120px;height:120px;object-fit:contain;"
+         alt="Telegram">
+
+    <h3>Telegram</h3>
+    <p>Android Messaging App</p>
+
+    <a class="download"
+       href="https://play.google.com/store/apps/details?id=org.telegram.messenger"
+       target="_blank">Download App</a>
+</div>
+
+
+
+<div class="card">
+    <img src="images/vidmate.jfif"
+         alt="VidMate"
+         style="width:120px;height:120px;object-fit:contain;">
+
+    <h3>VidMate</h3>
+
+    <p>Android Video Downloader App</p>
+
+    <a class="download"
+       href="https://www.vidmate-official.com/"
+       target="_blank"
+       rel="noopener noreferrer">
+       Download VidMate for Android
+    </a>
+</div>
+<div style="text-align: center; margin: 12px auto;">
+  <a href="https://an1.com/"
+     target="_blank"
+     rel="noopener noreferrer"
+     style="display: inline-block; background: #172554; color: white; padding: 14px 30px; border-radius: 10px; font-size: 18px; font-weight: bold; text-decoration: none;">
+    AN1.com →
+  </a>
+</div>
+
+</section>
+
+
+
+<section id="windows" class="section">
+    <h2>💻 Windows PC Software</h2>
+
+    <h3>🔥 Popular Windows Software</h3>
+
+    <!-- Google Chrome -->
+    <div class="card">
+        <img src="images/Googlechrome.jfif"
+             alt="GoogleChrome"
+             style="width:120px;height:120px;object-fit:contain;">
+
+        <h3>Google Chrome</h3>
+        <p>Fast Windows Web Browser</p>
+
+        <a class="download"
+           href="https://www.google.com/chrome/"
+           target="_blank">Download Software</a>
+    </div>
+
+    <!-- VLC Player -->
+    <div class="card">
+        <img src="images/VLC%20Player.jfif"
+             alt="VLC Media Player"
+             style="width:120px;height:120px;object-fit:contain;">
+
+        <h3>VLC Media Player</h3>
+        <p>Windows Video and Music Player</p>
+
+        <a class="download"
+           href="https://www.videolan.org/vlc/"
+           target="_blank">Download Software</a>
+    </div>
+
+    <!-- 7-Zip -->
+    <div class="card">
+        <img src="images/7-Zip.jfif"
+             alt="7-Zip"
+             style="width:120px;height:120px;object-fit:contain;">
+
+        <h3>7-Zip</h3>
+        <p>Windows File Compression Software</p>
+
+        <a class="download"
+           href="https://www.7-zip.png/"
+           target="_blank">Download Software</a>
+    </div>
+
+
+</main>
+
+<footer></body>
+           Aalim Ansari Dhampur
+</footer>
+
+<script>
+function showSection(id) {
+    document.querySelectorAll('.section').forEach(section => {
+        section.classList.remove('active');
+    });
+
+    document.getElementById(id).classList.add('active');
+    document.getElementById('search').value = '';
+    searchItems();
+}
+
+function searchItems() {
+    let value = document.getElementById('search').value.toLowerCase();
+
+    document.querySelectorAll('.section.active .card').forEach(card => {
+        card.style.display = card.innerText.toLowerCase().includes(value)
+            ? 'block' : 'none';
+    });
+}
+</script>
+<div style="text-align: center; margin: 30px auto;">
+    <a href="identity.html"
+       style="display: inline-block;
+              background: #00ffc3;
+              color: #080d20;
+              padding: 14px 30px;
+              border-radius: 10px;
+              font-size: 20px;
+              font-weight: bold;
+              text-decoration: none;">
+        website Made by →
+    </a>
+</div>
+
+</body>
+
+</html>
